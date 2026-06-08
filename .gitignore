@@ -1,0 +1,24 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Local data (optional to ignore, but good practice since they can be re-downloaded)
+data/sms_raw.tsv
+data/spam.csv
+
+# Saved models (can be re-trained)
+models/
